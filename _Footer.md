@@ -1,2 +1,1 @@
-
-***
+<img src="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/wiki/images/footer_project.png" width="100%">
