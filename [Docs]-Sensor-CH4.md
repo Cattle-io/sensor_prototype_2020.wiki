@@ -1,1 +1,1 @@
-[INIR CH4 SENSOR](https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/INIR_CH4_SENSOR_DS-0229.pdf)
+![INIR CH4 SENSOR  DS-0229](https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/INIR_CH4_SENSOR_DS-0229.pdf)
