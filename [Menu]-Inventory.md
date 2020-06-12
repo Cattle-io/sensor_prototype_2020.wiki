@@ -19,10 +19,12 @@
 </thead>
 <tbody>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>DS-0229</td>
+    <td><img src="https://github.com/Cattle-io/sensor_prototype_2020/raw/master/docs/datasheets/CH4_THUMB.PNG?raw=true</td>
+    <td>x8</td>
+    <td>Sensor de Metano</td>
+    <td>Uniandes</td>
+    <td>Uniandes</td>
   </tr>
   <tr>
     <td></td>
