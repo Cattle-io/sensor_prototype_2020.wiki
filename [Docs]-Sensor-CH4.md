@@ -61,3 +61,76 @@
   </tr>
 </thead>
 </table>
+
+
+
+
+
+
+# Gas and Liquid Flow Sensor Module FS1012
+
+<table>
+<thead>
+  <tr>
+    <th colspan="2" rowspan="8" width="35%">
+     <a href="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/FLUX_SENSOR_IDT_FS1012.pdf">
+      <img src="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/FLUX_THUMB.PNG?raw=true">
+      </a>
+    </th>
+    <th colspan="4">FS1012 DATASHEET</th>
+  </tr>
+  <tr>
+    <td colspan="4">
+     The FS1012 MEMS mass flow sensor module measures the flow
+rate using the thermo-transfer (calorimetric) principle. The FS1012
+is capable of measuring a gas or liquid medium.
+<br>
+     <a href="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/INIR_CH4_SENSOR_DS-0229.pdf">
+     PDF DATASHEET
+     </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Heater Voltage Supply</strong>
+    </td>
+    <td>
+     <strong>Storage Temperature </strong>
+    </td>
+    <td><strong>Burst Pressure</strong> </td>
+    <td><strong>Operating Pressure</strong></td>
+  </tr>
+  <tr>
+    <td>3.3VDC</td>
+    <td>32mA</td>
+    <td>38400 as default, 115200, 19200, 9600 </td>
+    <td>[80 - 129] kpa</td>
+  </tr>
+  <tr>
+    <td><strong>Ambient Operating Temperature</strong> </td>
+    <td><strong>Response Time</strong> </td>
+    <td><strong>Gas Flow
+</strong> </td>
+    <td><strong>Liquid Flow
+</strong> </td>
+  </tr>
+  <tr>
+    <td>85 °C</td>
+    <td>5ms</td>
+    <td>10 SLPM </td>
+    <td>1.0 SLPM</td>
+  </tr>
+  <tr>
+    <td><strong>Weight</strong></td>
+    <td><strong>Diameter (D)</strong></td>
+    <td><strong>Height (H)</strong></td>
+    <td><strong>Pins Height (pH)</strong></td>
+  </tr>
+  <tr>
+    <td>29g</td>
+    <td>20mm</td>
+    <td>16.60mm</td>
+    <td>4.8mm </td>
+  </tr>
+</thead>
+</table>
