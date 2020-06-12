@@ -88,7 +88,7 @@
 rate using the thermo-transfer (calorimetric) principle. The FS1012
 is capable of measuring a gas or liquid medium.
 <br>
-     <a href="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/INIR_CH4_SENSOR_DS-0229.pdf">
+     <a href="https://github.com/Cattle-io/sensor_prototype_2020/blob/master/docs/datasheets/FLUX_SENSOR_IDT_FS1012.pdf">
      PDF DATASHEET
      </a>
     </td>
