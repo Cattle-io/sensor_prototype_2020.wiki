@@ -18,21 +18,27 @@
   </tr>
 </thead>
 <tbody>
+
   <tr>
     <td>DS-0229</td>
     <td>
-<img src="https://github.com/Cattle-io/sensor_prototype_2020/raw/master/docs/datasheets/CH4_THUMB.PNG?raw=true
+<img src="https://github.com/Cattle-io/sensor_prototype_2020/raw/master/docs/datasheets/CH4_THUMB.PNG?raw=true" width="150px">
 </td>
     <td>x8</td>
     <td>Sensor de Metano</td>
     <td>Uniandes</td>
     <td>Uniandes</td>
+<td>Libre, no esta ocupado en ningún proyecto</td>
   </tr>
+
+
   <tr>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
+
+
 </tbody>
 </table>
