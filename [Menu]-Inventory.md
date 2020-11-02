@@ -1,3 +1,19 @@
+# Para Experimento
+* Extensión
+* Router
+* Board
+* Yugo en PBC
+* Computador + Cargador
+* Raspberry Pi
+* Baterías (Cargadas)
+* Cargador de Baterías
+* Amarres, Argollas
+* Tubos
+* Bozal
+* Multímetro
+* Tubos > 2 Pulgadas
+
+
 # Uniandes
 * 1xSensor de CH4
 * 2xSensor de Flujo
